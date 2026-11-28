@@ -1,4 +1,4 @@
-# Structured-Dictionary-learning-of-rating-migration-matrices-for-credit-risk-modelling-
+# Structured-Dictionary-learning-of-rating-migration-matrices-for-credit-risk-modelling
 
 **Replication & extension of Allouche et al. (2024) in SAS**
 
